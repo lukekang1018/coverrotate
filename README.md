@@ -26,6 +26,14 @@
 
 <img src="docs/screenshot-main.jpg" alt="커버 회전 실행 화면" width="320">
 
+## 실행 영상
+
+[![CoverRotate 실행 영상](docs/video-thumb.jpg)](https://github.com/lukekang1018/coverrotate/releases/download/v1.5/CoverRotate-v1.5-demo.mp4)
+
+▶ [실행 영상 보기 (mp4, 약 34초)](https://github.com/lukekang1018/coverrotate/releases/download/v1.5/CoverRotate-v1.5-demo.mp4)
+
+![커버 화면 회전 미리보기 (GIF)](docs/demo.gif)
+
 ## 설치 방법 (Windows PC + ADB)
 
 이 앱은 스마트폰에 파일을 복사하는 방식이 아니라, **Windows PC에서 ADB 명령으로 설치**합니다. 아래 순서를 차례로 따라 하세요.
